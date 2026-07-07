@@ -1,0 +1,70 @@
+.toggle {
+  position: relative;
+  width: 56px;
+  height: 32px;
+  border-radius: 999px;
+  background: var(--color-toggle-bg);
+  border: 1.5px solid var(--color-toggle-border);
+  display: flex;
+  align-items: center;
+  padding: 3px;
+  transition:
+    background-color 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+  box-shadow: 0 2px 8px var(--color-shadow);
+}
+
+.toggle:hover {
+  border-color: var(--color-pastel-blue);
+}
+
+.toggle:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+.thumb {
+  position: absolute;
+  left: 3px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--color-accent);
+  box-shadow: 0 2px 6px var(--color-shadow);
+  z-index: 1;
+}
+
+.iconSun,
+.iconMoon {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 0.8rem;
+  line-height: 1;
+  color: var(--color-toggle-icon);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.iconSun {
+  right: 7px;
+}
+
+.iconMoon {
+  left: 7px;
+}
+
+/* Dim the inactive icon so the active side reads clearly */
+.warm .iconMoon {
+  opacity: 0.35;
+}
+
+.dark .iconSun {
+  opacity: 0.35;
+}
+
+.warm .iconSun,
+.dark .iconMoon {
+  opacity: 1;
+}

@@ -1,0 +1,50 @@
+/* Theme tokens — switch via data-theme on <html> */
+
+:root,
+[data-theme='warm'] {
+  --color-bg: #f3ece3;
+  --color-bg-soft: #ebe3d8;
+  --color-surface: #fff8f0;
+  --color-surface-elevated: #ffffff;
+  --color-pastel-blue: #b8d4e8;
+  --color-pastel-blue-soft: #d4e6f3;
+  --color-accent: #c45c3e;
+  --color-accent-hover: #a84a30;
+  --color-accent-muted: rgba(196, 92, 62, 0.15);
+  --color-text: #2a2f36;
+  --color-text-muted: #5c6670;
+  --color-border: rgba(42, 47, 54, 0.12);
+  --color-shadow: rgba(42, 47, 54, 0.08);
+  --color-nav-bg: rgba(243, 236, 227, 0.85);
+  --color-nav-text: #2a2f36;
+  --color-logo-mark-fg: #fff8f0;
+  --color-toggle-bg: #d4e6f3;
+  --color-toggle-border: rgba(42, 47, 54, 0.18);
+  --color-toggle-icon: #2a2f36;
+  --color-hero-glow: rgba(184, 212, 232, 0.45);
+  --color-card-hover: rgba(184, 212, 232, 0.25);
+}
+
+[data-theme='dark'] {
+  --color-bg: #161a21;
+  --color-bg-soft: #1e232c;
+  --color-surface: #242a34;
+  --color-surface-elevated: #2c3340;
+  --color-pastel-blue: #5b8ba0;
+  --color-pastel-blue-soft: #3d5f72;
+  --color-accent: #e8a87c;
+  --color-accent-hover: #f4b88e;
+  --color-accent-muted: rgba(232, 168, 124, 0.15);
+  --color-text: #ece7e0;
+  --color-text-muted: #a8a29a;
+  --color-border: rgba(236, 231, 224, 0.1);
+  --color-shadow: rgba(0, 0, 0, 0.35);
+  --color-nav-bg: rgba(22, 26, 33, 0.92);
+  --color-nav-text: #f5f1eb;
+  --color-logo-mark-fg: #161a21;
+  --color-toggle-bg: #3a4554;
+  --color-toggle-border: rgba(184, 212, 232, 0.45);
+  --color-toggle-icon: #f5f1eb;
+  --color-hero-glow: rgba(91, 139, 160, 0.2);
+  --color-card-hover: rgba(91, 139, 160, 0.12);
+}
