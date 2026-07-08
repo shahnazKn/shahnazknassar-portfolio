@@ -9,6 +9,7 @@
     "preview": "node scripts/run-vite.mjs preview"
   },
   "dependencies": {
+    "@amplitude/unified": "^1.1.20",
     "framer-motion": "^12.23.12",
     "react": "^19.1.1",
     "react-dom": "^19.1.1"
