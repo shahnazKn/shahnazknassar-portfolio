@@ -16,6 +16,9 @@ const item = {
   visible: { opacity: 1, y: 0, transition: { duration: 0.55, ease: 'easeOut' as const } },
 };
 
+const orbitNodes = ['React', 'TypeScript', 'Angular', 'Next.js', 'Vue.js', 'Ext JS'];
+const ORBIT_RADIUS = 128;
+
 export function Hero() {
   return (
     <section id="hero" className={styles.hero}>
@@ -38,7 +41,7 @@ export function Hero() {
             {portfolioData.title}
           </motion.p>
           <motion.p className={styles.summary} variants={item}>
-            Building scalable SPAs with React & TypeScript — from Figma pixels to Web3 wallet flows.
+            {portfolioData.heroTagline}
           </motion.p>
           <motion.div className={styles.actions} variants={item}>
             <Button href="#projects">View Projects</Button>
@@ -52,12 +55,12 @@ export function Hero() {
               <span className={styles.statLabel}>Years Experience</span>
             </div>
             <div className={styles.stat}>
-              <span className={styles.statValue}>4</span>
-              <span className={styles.statLabel}>Major Projects</span>
+              <span className={styles.statValue}>25%</span>
+              <span className={styles.statLabel}>Performance Gains</span>
             </div>
             <div className={styles.stat}>
-              <span className={styles.statValue}>Web3</span>
-              <span className={styles.statLabel}>Wallet Integration</span>
+              <span className={styles.statValue}>3</span>
+              <span className={styles.statLabel}>Industry Domains</span>
             </div>
           </motion.div>
         </motion.div>
@@ -68,35 +71,52 @@ export function Hero() {
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.7, delay: 0.4, ease: 'easeOut' }}
         >
-          <div className={styles.orbit}>
+          <div className={styles.stage}>
             <motion.div
-              className={styles.orbitRing}
-              animate={{ rotate: 360 }}
-              transition={{ duration: 24, repeat: Infinity, ease: 'linear' }}
+              className={styles.pulse}
+              animate={{ scale: [1, 1.25, 1], opacity: [0.55, 0.15, 0.55] }}
+              transition={{ duration: 4, repeat: Infinity, ease: 'easeInOut' }}
             />
-            <div className={styles.avatar}>
+            <div className={`${styles.ring} ${styles.ringOuter}`} />
+            <motion.div
+              className={`${styles.ring} ${styles.ringInner}`}
+              animate={{ rotate: -360 }}
+              transition={{ duration: 32, repeat: Infinity, ease: 'linear' }}
+            />
+
+            <motion.div
+              className={styles.orbitField}
+              animate={{ rotate: 360 }}
+              transition={{ duration: 28, repeat: Infinity, ease: 'linear' }}
+            >
+              {orbitNodes.map((node, index) => {
+                const angle = (index / orbitNodes.length) * Math.PI * 2;
+                const x = Math.cos(angle) * ORBIT_RADIUS;
+                const y = Math.sin(angle) * ORBIT_RADIUS;
+                return (
+                  <div
+                    key={node}
+                    className={styles.node}
+                    style={{ transform: `translate(-50%, -50%) translate(${x}px, ${y}px)` }}
+                  >
+                    <motion.span
+                      className={styles.nodeInner}
+                      animate={{ rotate: -360 }}
+                      transition={{ duration: 28, repeat: Infinity, ease: 'linear' }}
+                    >
+                      {node}
+                    </motion.span>
+                  </div>
+                );
+              })}
+            </motion.div>
+
+            <motion.div
+              className={styles.avatar}
+              animate={{ y: [0, -12, 0] }}
+              transition={{ duration: 5, repeat: Infinity, ease: 'easeInOut' }}
+            >
               <span>SKN</span>
-            </div>
-            <motion.div
-              className={`${styles.floatingTag} ${styles.tag1}`}
-              animate={{ y: [0, -8, 0] }}
-              transition={{ duration: 3, repeat: Infinity, ease: 'easeInOut' }}
-            >
-              React
-            </motion.div>
-            <motion.div
-              className={`${styles.floatingTag} ${styles.tag2}`}
-              animate={{ y: [0, 8, 0] }}
-              transition={{ duration: 3.5, repeat: Infinity, ease: 'easeInOut' }}
-            >
-              TypeScript
-            </motion.div>
-            <motion.div
-              className={`${styles.floatingTag} ${styles.tag3}`}
-              animate={{ y: [0, -6, 0] }}
-              transition={{ duration: 2.8, repeat: Infinity, ease: 'easeInOut' }}
-            >
-              Web3
             </motion.div>
           </div>
         </motion.div>

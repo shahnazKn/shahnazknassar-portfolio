@@ -94,6 +94,28 @@
   font-size: 0.8rem;
 }
 
+.certLink {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.3rem;
+  color: var(--color-text-muted);
+  transition: color 0.2s ease;
+}
+
+.certLink:hover {
+  color: var(--color-accent);
+}
+
+.certArrow {
+  font-size: 0.75rem;
+  opacity: 0.7;
+  transition: transform 0.2s ease;
+}
+
+.certLink:hover .certArrow {
+  transform: translate(2px, -2px);
+}
+
 @media (max-width: 768px) {
   .grid {
     grid-template-columns: 1fr;

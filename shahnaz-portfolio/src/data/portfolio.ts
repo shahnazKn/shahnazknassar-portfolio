@@ -24,6 +24,16 @@ export interface EducationItem {
   period: string;
 }
 
+export interface CertificationItem {
+  name: string;
+  url?: string;
+}
+
+export interface SkillItem {
+  name: string;
+  level?: string;
+}
+
 export interface PortfolioData {
   name: string;
   title: string;
@@ -33,24 +43,27 @@ export interface PortfolioData {
   linkedin: string;
   linkedinUrl: string;
   summary: string;
+  heroTagline: string;
   navLinks: NavLink[];
-  skills: string[];
+  skills: SkillItem[];
   experience: ExperienceItem[];
   projects: ProjectItem[];
   education: EducationItem[];
-  certifications: string[];
+  certifications: CertificationItem[];
 }
 
 export const portfolioData: PortfolioData = {
   name: 'Shahnaz K Nassar',
-  title: 'Frontend Developer | Software Engineer',
+  title: 'Senior Frontend Developer',
   location: 'Dubai, UAE',
   email: 'shahnazknassar@gmail.com',
   phone: '+971 *** *** 469',
   linkedin: 'linkedin.com/in/shahnaz-k-nassar',
   linkedinUrl: 'https://linkedin.com/in/shahnaz-k-nassar',
   summary:
-    'Software Engineer with 6+ years of frontend development experience building scalable web applications using React, Angular, and TypeScript. Experienced in developing Single Page Applications (SPAs), integrating Web3 wallets, and handling blockchain-based transactions. Strong in creating reusable components, optimizing performance, and implementing responsive UI from Figma designs.',
+    'Result-driven Senior Frontend Developer with 6+ years of experience designing, developing, and optimizing high-performance enterprise web applications across Life Sciences, Automotive, and Web3/FinTech domains.\n Proficient in React.js, Angular, Ext JS, TypeScript, and modern JavaScript (ES6+).\n Proven track record of boosting application performance by 25%, elevating stakeholder satisfaction, and transforming complex data into intuitive, high-clarity user dashboards.\n Expert in converting Figma designs into scalable, reusable code within Agile environments.',
+  heroTagline:
+    'Building high-performance SPAs across Life Sciences, Automotive, and Web3 — from Figma designs to real-time dashboards.',
   navLinks: [
     { id: 'about', label: 'About' },
     { id: 'skills', label: 'Skills' },
@@ -60,31 +73,35 @@ export const portfolioData: PortfolioData = {
     { id: 'contact', label: 'Contact' },
   ],
   skills: [
-    'JavaScript',
-    'TypeScript',
-    'React.js',
-    'Angular',
-    'Vue.js',
-    'Ext JS',
-    'HTML5',
-    'CSS3',
-    'Tailwind CSS',
-    'Styled Components',
-    'SPA Architecture',
-    'Responsive Design',
-    'REST APIs',
-    'WebSockets',
-    'NgRx',
-    'Webpack',
-    'Git',
-    'Jenkins',
-    'CI/CD',
-    'Jasmine',
-    'Figma-to-Code',
-    'Performance Optimization',
-    'Accessibility (ARIA)',
-    'Web3 / RainbowKit',
-    'Agile Development',
+    { name: 'React.js' },
+    { name: 'Angular' },
+    { name: 'Sencha Ext JS' },
+    { name: 'Vue.js', level: 'Beginner' },
+    { name: 'Next.js', level: 'Beginner' },
+    { name: 'JavaScript (ES6+)' },
+    { name: 'TypeScript' },
+    { name: 'HTML5' },
+    { name: 'CSS' },
+    { name: 'Tailwind CSS' },
+    { name: 'Single Page Applications' },
+    { name: 'Redux' },
+    { name: 'React Context API' },
+    { name: 'NgRx' },
+    { name: 'RESTful APIs' },
+    { name: 'WebSockets' },
+    { name: 'Web3 & Wallet Integrations' },
+    { name: 'Amplitude Analytics' },
+    { name: 'Life Sciences' },
+    { name: 'Automotive' },
+    { name: 'Webpack' },
+    { name: 'Vercel' },
+    { name: 'CI/CD' },
+    { name: 'Jasmine' },
+    { name: 'Karma' },
+    { name: 'Agile / Scrum' },
+    { name: 'Code Reviews' },
+    { name: 'Figma-to-Code' },
+    { name: 'Performance Optimization' },
   ],
   experience: [
     {
@@ -93,91 +110,90 @@ export const portfolioData: PortfolioData = {
       location: 'Dubai, UAE',
       period: 'Feb 2026 — Present',
       highlights: [
-        'Develop interactive SPAs using React and TypeScript.',
-        'Build reusable, responsive UI components.',
-        'Integrate Web3 wallet connectivity using RainbowKit.',
-        'Implement wallet authentication and blockchain transaction flows.',
-        'Handle asynchronous data and real-time transaction updates.',
-        'Collaborate with backend and blockchain teams for API and Web3 integration.',
+        'Engineered highly interactive SPAs using React and TypeScript for decentralized Web3 operations.',
+        'Integrated secure Web3 wallet connectivity via RainbowKit, enabling authentication and multi-step blockchain transaction flows.',
+        'Optimized asynchronous data streaming and WebSockets to present real-time transaction updates on user dashboards.',
+        'Integrated Amplitude analytics for the marketing team, enabling user-behavior tracking and data-driven marketing analysis.',
+        'Partnered with backend and smart contract engineering teams to align API contracts and secure frontend user interactions.',
       ],
     },
     {
       company: 'Cognizant Technology Solutions',
-      role: 'Frontend Developer',
+      role: 'Senior Frontend Developer',
       location: 'India',
-      period: 'Jul 2020 — Nov 2025',
+      period: 'Jul 2020 — Dec 2025',
       highlights: [
-        'Built and maintained frontend applications using Angular, React, and Ext JS.',
-        'Integrated REST APIs and implemented role-based UI flows.',
-        'Improved performance through lazy loading, caching, and optimized rendering.',
-        'Developed modular components and complex form validations.',
-        'Worked with NgRx for state management in Angular applications.',
-        'Converted Figma designs into responsive UI components.',
-        'Supported CI/CD workflows and deployment using Jenkins.',
-        'Created unit tests using Jasmine and supported UAT activities.',
+        'Developed and scaled remote monitoring dashboards for clinical laboratory equipment, automating critical alert triggers and device-service workflows.',
+        'Built an enterprise-grade after-sales parts management system with 3D image components and global localization ($i18n$), improving asset visibility and stakeholder satisfaction.',
+        'Spearheaded user-dashboard development for a large-scale legacy migration to a modern IoT platform (ThingWorx), ensuring seamless workflow continuity for global users.',
+        'Improved core application rendering speeds and reduced load times by 25% through lazy loading, state caching, and DOM performance tuning.',
+        'Created reusable component libraries, mentored junior developers, and conducted unit testing (Jasmine/Karma) with QA during UAT for zero-defect releases.',
       ],
     },
   ],
   projects: [
     {
       title: 'RestaurantPro',
-      stack: ['React', 'Node.js', 'MongoDB', 'Tailwind CSS', 'Razorpay'],
-      description: 'Full-stack restaurant management platform with role-based access.',
+      stack: ['React', 'Node.js', 'Express', 'MongoDB', 'Razorpay'],
+      description:
+        'Full-stack restaurant management platform with role-based access control and integrated payment processing.',
       highlights: [
-        'Built responsive UI with reusable React components.',
-        'Implemented authentication and REST API integration.',
-        'Integrated Razorpay for payment processing.',
-        'Deployed using CI/CD pipelines.',
-      ],
-    },
-    {
-      title: 'Parts Editing Application',
-      stack: ['Angular'],
-      description: 'After-sales parts management with 3D visualization.',
-      highlights: [
-        'Implemented 3D image viewing capabilities.',
-        'Built service ticket raising workflows.',
+        'Developed a responsive MERN-stack application with role-based access control (RBAC).',
+        'Integrated Razorpay for client-side payment processing.',
+        'Built reusable React components and REST API integrations.',
       ],
     },
     {
       title: 'Instrument Health Suite',
-      stack: ['Vue', 'ThingWorx'],
-      description: 'Lab equipment monitoring dashboards.',
+      stack: ['Vue.js', 'ThingWorx'],
+      description: 'Life Sciences remote monitoring dashboards for clinical laboratory equipment.',
       highlights: [
-        'Built dashboards for equipment health monitoring.',
-        'Implemented login, alerts, and service workflows.',
+        'Built dashboards for equipment health monitoring across clinical laboratory environments.',
+        'Automated critical alert triggers and device-service workflows to reduce issue-resolution time.',
+        'Implemented login, alerts, and service workflows for non-technical end users.',
       ],
     },
     {
-      title: 'Axeda Migration App',
-      stack: ['ThingWorx'],
-      description: 'Legacy IoT system migration to modern platform.',
+      title: 'After-Sales Parts Application',
+      stack: ['Angular', 'Sencha Ext JS'],
+      description: 'Enterprise automotive parts management with 3D visualization and global localization.',
       highlights: [
-        'Migrated legacy system to new IoT platform.',
-        'Developed user dashboards and workflow tracking.',
+        'Built an enterprise-grade parts management system with 3D image components.',
+        'Implemented global localization ($i18n$) for international stakeholder access.',
+        'Enhanced asset visibility and stakeholder satisfaction across the supply chain.',
+      ],
+    },
+    {
+      title: 'IoT Platform Migration',
+      stack: ['ThingWorx'],
+      description: 'Large-scale legacy IoT system migration to a modern platform.',
+      highlights: [
+        'Spearheaded user-dashboard development for legacy-to-ThingWorx migration.',
+        'Secured seamless workflow continuity for global users during platform transition.',
+        'Developed workflow tracking and monitoring interfaces for IoT operations.',
       ],
     },
   ],
   education: [
     {
-      degree: 'Masters in Computer Application (MCA)',
+      degree: 'Master of Computer Applications (MCA)',
       institution: 'Amrita Vishwa Vidyapeetham',
-      period: '2018 — 2020',
+      period: '2020',
     },
     {
-      degree: 'Bachelors in Computer Application (BCA)',
+      degree: 'Bachelor of Computer Applications (BCA)',
       institution: 'Amrita Vishwa Vidyapeetham',
-      period: '2015 — 2018',
-    },
-    {
-      degree: 'Higher Secondary (CBSE)',
-      institution: 'Al Ameen Public School, Ernakulam, India',
-      period: '2015',
+      period: '2018',
     },
   ],
   certifications: [
-    'Full Stack Developer (MERN Stack) — Illinois Technology via Entri Elevate (2025)',
-    'Mastering Sencha Ext JS — Udemy (2025)',
-    'ThingWorx Fundamental & Professional — PTC University',
+    {
+      name: 'Full Stack Developer (MERN Stack) — Illinois Technology (via Entri Elevate) (2025)',
+      url: 'https://www.credly.com/badges/13c739bd-5491-4686-ada7-ff3d4951d671',
+    },
+    {
+      name: 'Mastering Sencha Ext JS — Udemy (2023)',
+      url: 'https://www.udemy.com/certificate/UC-c16788d8-0178-45c8-9524-f83cb5d374b2/',
+    },
   ],
 };

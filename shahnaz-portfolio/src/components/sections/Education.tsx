@@ -37,7 +37,23 @@ export function Education() {
           <h3 className={styles.certTitle}>Certifications</h3>
           <ul>
             {portfolioData.certifications.map((cert) => (
-              <li key={cert}>{cert}</li>
+              <li key={cert.name}>
+                {cert.url ? (
+                  <a
+                    className={styles.certLink}
+                    href={cert.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    {cert.name}
+                    <span className={styles.certArrow} aria-hidden>
+                      ↗
+                    </span>
+                  </a>
+                ) : (
+                  cert.name
+                )}
+              </li>
             ))}
           </ul>
         </motion.div>

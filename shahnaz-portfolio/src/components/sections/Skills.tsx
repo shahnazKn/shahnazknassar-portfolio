@@ -28,8 +28,8 @@ export function Skills() {
         viewport={{ once: true, margin: '-40px' }}
       >
         {portfolioData.skills.map((skill) => (
-          <motion.div key={skill} variants={item} whileHover={{ scale: 1.06 }}>
-            <Badge label={skill} />
+          <motion.div key={skill.name} variants={item} whileHover={{ scale: 1.06 }}>
+            <Badge label={skill.name} level={skill.level} />
           </motion.div>
         ))}
       </motion.div>

@@ -37,6 +37,7 @@
   font-weight: 600;
   font-size: 0.95rem;
   margin-bottom: 0.2rem;
+  color: var(--color-text);
 }
 
 .tabPeriod {
@@ -98,24 +99,23 @@
   }
 
   .tabs {
-    flex-direction: row;
-    overflow-x: auto;
-    padding-bottom: 0.5rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 0.6rem;
   }
 
   .tab {
-    min-width: 200px;
-    flex-shrink: 0;
+    text-align: center;
   }
 }
 
 @media (max-width: 360px) {
   .tabs {
-    gap: 0.4rem;
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
   }
 
   .tab {
-    min-width: 170px;
     padding: 0.85rem 0.9rem;
   }
 
@@ -129,12 +129,5 @@
 
   .role {
     font-size: 1.2rem;
-  }
-}
-
-@media (max-width: 280px) {
-  .tab {
-    min-width: 150px;
-    padding: 0.8rem 0.8rem;
   }
 }
