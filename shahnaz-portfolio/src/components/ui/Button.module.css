@@ -52,3 +52,17 @@
   color: var(--color-text);
   background: var(--color-card-hover);
 }
+
+@media (max-width: 360px) {
+  .button {
+    padding: 0.65rem 1.05rem;
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 280px) {
+  .button {
+    padding: 0.6rem 0.95rem;
+    font-size: 0.88rem;
+  }
+}

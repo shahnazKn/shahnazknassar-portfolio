@@ -13,7 +13,7 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  height: 4rem;
+  height: var(--navbar-height);
   gap: 1rem;
 }
 
@@ -120,5 +120,64 @@
 
   .mobileNav {
     display: flex;
+  }
+}
+
+@media (max-width: 480px) {
+  .inner {
+    gap: 0.75rem;
+  }
+
+  .navLink {
+    padding: 0.45rem 0.7rem;
+  }
+}
+
+@media (max-width: 360px) {
+  .logoText {
+    display: none;
+  }
+
+  .logo {
+    gap: 0.45rem;
+  }
+
+  .logoMark {
+    width: 1.75rem;
+    height: 1.75rem;
+    border-radius: 0.45rem;
+    font-size: 0.95rem;
+  }
+
+  .actions {
+    gap: 0.5rem;
+  }
+
+  .menuBtn {
+    padding: 0.4rem;
+  }
+
+  .menuBtn span {
+    width: 20px;
+  }
+
+  .mobileNav {
+    padding: 0.4rem 0.75rem 0.75rem;
+  }
+
+  .mobileLink {
+    padding: 0.65rem 0.5rem;
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 280px) {
+  .menuBtn span {
+    width: 18px;
+  }
+
+  .mobileLink {
+    padding: 0.6rem 0.45rem;
+    font-size: 0.9rem;
   }
 }

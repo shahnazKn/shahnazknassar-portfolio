@@ -46,7 +46,7 @@ export const portfolioData: PortfolioData = {
   title: 'Frontend Developer | Software Engineer',
   location: 'Dubai, UAE',
   email: 'shahnazknassar@gmail.com',
-  phone: '+971 541 845 469',
+  phone: '+971 *** *** 469',
   linkedin: 'linkedin.com/in/shahnaz-k-nassar',
   linkedinUrl: 'https://linkedin.com/in/shahnaz-k-nassar',
   summary:

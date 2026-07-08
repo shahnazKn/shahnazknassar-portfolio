@@ -27,7 +27,7 @@ export function Contact() {
         <div className={styles.details}>
           <a href={`mailto:${portfolioData.email}`}>{portfolioData.email}</a>
           <span className={styles.divider}>·</span>
-          <a href={`tel:${portfolioData.phone.replace(/\s/g, '')}`}>{portfolioData.phone}</a>
+          <span>{portfolioData.phone}</span>
           <span className={styles.divider}>·</span>
           <span>{portfolioData.location}</span>
         </div>

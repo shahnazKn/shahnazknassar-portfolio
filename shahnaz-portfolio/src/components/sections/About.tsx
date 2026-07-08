@@ -33,7 +33,7 @@ export function About() {
           </div>
           <div className={styles.infoRow}>
             <span className={styles.infoLabel}>Phone</span>
-            <a href={`tel:${portfolioData.phone.replace(/\s/g, '')}`}>{portfolioData.phone}</a>
+            <span>{portfolioData.phone}</span>
           </div>
           <div className={styles.infoRow}>
             <span className={styles.infoLabel}>LinkedIn</span>

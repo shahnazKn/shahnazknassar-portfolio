@@ -68,3 +68,42 @@
 .dark .iconMoon {
   opacity: 1;
 }
+
+@media (max-width: 360px) {
+  .toggle {
+    width: 48px;
+    height: 28px;
+    padding: 2px;
+  }
+
+  .thumb {
+    width: 20px;
+    height: 20px;
+    left: 2px;
+  }
+
+  .iconSun,
+  .iconMoon {
+    font-size: 0.75rem;
+  }
+
+  .iconSun {
+    right: 6px;
+  }
+
+  .iconMoon {
+    left: 6px;
+  }
+}
+
+@media (max-width: 280px) {
+  .toggle {
+    width: 44px;
+    height: 26px;
+  }
+
+  .thumb {
+    width: 18px;
+    height: 18px;
+  }
+}
